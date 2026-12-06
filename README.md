@@ -53,3 +53,7 @@ All wallpapers are 3840x2160, generated with AI (Codex image generation) in a fl
     <td></td>
   </tr>
 </table>
+
+## License
+
+MIT License.
