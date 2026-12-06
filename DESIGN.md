@@ -53,7 +53,7 @@ Dark/bright variants and surfaces are lightness steps of the same colours.
 
 Ten flat poster images (Codex image generation, flat vector style, at most a handful of flat colours), upscaled
 for flat art and left in their generated colours, which already sit inside the palette: near-black ground,
-mauve, plum, sand, rose, peach and the cream sun. A painted set was tried first and replaced so the pack has
+mauve, plum, sand, rose, peach and the cream sun. The pack has
 one style. People appear only as small silhouettes; no faces. Order follows the story: the problem, the
 attempts to predict it, the human computer, the eras, the signal, the screens, the escape.
 
