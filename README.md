@@ -6,8 +6,6 @@ A dusty-rose Omarchy theme about a small figure standing under three suns. The p
 
 ![Rose Meridian Omarchy theme preview](preview.png)
 
-![Rose Meridian unlock screen with the figure-eight orbit](preview-unlock.png)
-
 ## Install
 
 ```bash
@@ -17,8 +15,8 @@ omarchy theme install https://github.com/Devis99/omarchy-rose-meridian-theme
 ## What's Included
 
 - Core Omarchy colours, a sun-disc window border (rose, cream, rose) and a matching bar, menu, launcher and popups.
-- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava and cliamp, plus Yaru-red icons.
-- A figure-eight Plymouth unlock logo and a 10-wallpaper set in `backgrounds/`.
+- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava and cliamp.
+- A 10-wallpaper set in `backgrounds/`.
 - The palette as a Base24 scheme in `rose-meridian-base24.yaml`.
 
 ## Palette
@@ -29,7 +27,7 @@ It is a dark theme that stays soft rather than neon. The sun's cream is the only
 
 ## Wallpapers
 
-All wallpapers are 3840x2160, generated with AI (Codex image generation) in a flat poster style and upscaled. They contain no frames from the series; this is an unofficial fan theme, and *3 Body Problem* belongs to Netflix and the original novels to Liu Cixin. Scene notes are in `backgrounds/SOURCES.md`.
+All wallpapers are 3840x2160, generated with AI (Codex image generation) in a flat poster style and upscaled. They contain no frames from the series; this is an unofficial fan theme, and *3 Body Problem* belongs to Netflix and the original novels to Liu Cixin. Scene notes are in `SOURCES.md`.
 
 <table>
   <tr>

@@ -57,12 +57,6 @@ mauve, plum, sand, rose, peach and the cream sun. The pack has
 one style. People appear only as small silhouettes; no faces. Order follows the story: the problem, the
 attempts to predict it, the human computer, the eras, the signal, the screens, the escape.
 
-## Boot unlock
-
-`unlock.png` is the figure-eight: the one stable, repeating solution of the three-body problem, drawn from the
-real orbit as a rose line with three equal bodies (cream, salmon, apricot) a third of a loop apart. Plymouth
-draws it on the theme background with the sun-cream text colour. `preview-unlock.png` shows the result.
-
 ## Guardrails
 
 - Keep the sun as the only bright warm light on screen; do not add a second lead accent.
