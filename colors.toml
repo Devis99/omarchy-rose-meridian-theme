@@ -36,3 +36,21 @@ bright_magenta       = "#e4b6c3"  # dawn_hi
 # Sun disc: the sun's face, corner to corner - rose rim, cream core, rose rim.
 hyprland_active_border = "rgb(ed9998) rgb(fbe4c5) rgb(ed9998) 45deg"
 hyprland_inactive_border = "rgba(665f5899)"  # sand
+
+# ANSI terminal colors
+color0 = "#23221f"
+color1 = "#c8787b"
+color2 = "#c6a573"
+color3 = "#fdca9f"
+color4 = "#c1aab4"
+color5 = "#cda0ad"
+color6 = "#ebc5d1"
+color7 = "#fbe4c5"
+color8 = "#9b9095"
+color9 = "#e08d90"
+color10 = "#ddbb88"
+color11 = "#ffe8d5"
+color12 = "#d8c0ca"
+color13 = "#e4b6c3"
+color14 = "#ffdde8"
+color15 = "#fdf0de"
