@@ -1,5 +1,7 @@
 # Rose Meridian Omarchy Theme
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/rose-meridian)
+
 A dusty-rose Omarchy theme about a small figure standing under three suns. The palette comes from the sunrise over the pyramid in the VR game of Netflix's *3 Body Problem* and from the wallpapers themselves: a near-neutral shadow ground, text in the sun's own cream, and one warm family from deep rose to apricot. The sun disc is the theme's object: it frames the focused window corner to corner, and the selected menu row stands between two of its pillars.
 
 ## Preview
